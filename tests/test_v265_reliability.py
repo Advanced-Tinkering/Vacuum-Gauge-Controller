@@ -210,15 +210,17 @@ class ControllerTests(unittest.TestCase):
         self.assertEqual(widget.channel.analog_cal_measured_v1, before['analog_cal_measured_v1'])
 
     def test_calibration_is_locked_during_recording_and_metadata_saved(self):
-        with patch.object(appmod.QInputDialog, 'getText', return_value=('test', True)):
+        with patch.object(appmod.TouchKeyboardDialog, 'get_text', return_value=('test', True)) as name_dialog:
             self.window.toggle_recording(True)
+        name_dialog.assert_called_once()
+        self.assertTrue(self.window.recording)
         d = self.dialog()
         for widget in d.channel_widgets:
             self.assertFalse(widget.analog_cal_section.isEnabled())
             self.assertFalse(widget.analog_cal_enable.isEnabled())
         metadata = Path(self.window.csv_file.name).with_suffix('.metadata.json')
         data = json.loads(metadata.read_text())
-        self.assertEqual(data['software_version'], '2.66')
+        self.assertEqual(data['software_version'], appmod.SOFTWARE_VERSION)
         self.assertIn('analog_calibration_enabled', data['channels'][0])
 
     def test_capture_averages_unique_fresh_samples(self):

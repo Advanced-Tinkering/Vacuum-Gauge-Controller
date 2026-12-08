@@ -302,8 +302,9 @@ class ControllerTests(unittest.TestCase):
     def start_recording(self, mode="diagnostic"):
         w = self.window
         w.recording_mode = mode
-        with patch.object(appmod.QInputDialog, "getText", return_value=("test", True)):
+        with patch.object(appmod.TouchKeyboardDialog, "get_text", return_value=("test", True)) as name_dialog:
             w.toggle_recording(True)
+        name_dialog.assert_called_once()
         self.assertTrue(w.recording)
         return Path(w.csv_file.name)
 

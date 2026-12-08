@@ -18,9 +18,15 @@ class RecordingFlowTests(unittest.TestCase):
         self.assertIn("re", imported)
 
     def test_recording_flow_uses_name_dialog_and_internal_folder(self) -> None:
-        self.assertIn("QInputDialog.getText", SOURCE)
-        self.assertIn("RECORDINGS_DIR", SOURCE)
-        self.assertIn("sanitize_recording_name", SOURCE)
+        tree = ast.parse(SOURCE)
+        controller = next(node for node in tree.body
+                          if isinstance(node, ast.ClassDef) and node.name == "GaugeController")
+        method = next(node for node in controller.body
+                      if isinstance(node, ast.FunctionDef) and node.name == "toggle_recording")
+        source = ast.get_source_segment(SOURCE, method)
+        self.assertIn("TouchKeyboardDialog.get_text", source)
+        self.assertIn("RECORDINGS_DIR", source)
+        self.assertIn("sanitize_recording_name", source)
 
 
 if __name__ == "__main__":

@@ -3,9 +3,15 @@ name: Regression tests
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'README.md'
   pull_request:
     branches: [main]
   workflow_dispatch:
+
+concurrency:
+  group: regression-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
@@ -42,4 +48,5 @@ jobs:
       - name: Check Python syntax
         run: python -m compileall -q .
       - name: Run regression suite
-        run: python -m unittest discover -s tests -v
+        run: |
+          python -u -c 'import faulthandler, unittest; faulthandler.dump_traceback_later(120, repeat=True); unittest.main(module=None, argv=["unittest", "discover", "-s", "tests", "-v"])'
