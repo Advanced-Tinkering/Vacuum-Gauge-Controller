@@ -1,0 +1,48 @@
+{
+  "name": "New gas-calibrated sensor",
+  "profile": {
+    "formula": "10 ** ((U - c) / slope)",
+    "parameters": {
+      "slope": 1.0
+    },
+    "valid_voltage_min": 0.0,
+    "valid_voltage_max": 10.0,
+    "pressure_min_mbar": 1e-06,
+    "pressure_max_mbar": 1000.0,
+    "units": {
+      "mbar": {
+        "c": 0.0,
+        "to_mbar": 1.0
+      },
+      "Pa": {
+        "c": 2.0,
+        "to_mbar": 0.01
+      },
+      "Torr": {
+        "c": -0.125,
+        "to_mbar": 1.333223684
+      }
+    },
+    "measurement_principle": "Not specified",
+    "output_signal": "0–10 V",
+    "measurement_range": "1e-6 to 1e3 mbar",
+    "reference": "Enter manufacturer manual or source",
+    "gas_calibration": {
+      "reference_gas": "Air",
+      "regions_mbar": [
+        {
+          "name": "Entire calibrated range",
+          "min": null,
+          "max": null,
+          "min_inclusive": true,
+          "max_inclusive": true,
+          "factors": {
+            "Air": 1.0,
+            "N2": 1.0,
+            "Ar": 1.0
+          }
+        }
+      ]
+    }
+  }
+}

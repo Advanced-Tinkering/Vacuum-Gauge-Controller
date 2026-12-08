@@ -1,0 +1,106 @@
+{
+  "name": "BPG402-S",
+  "profile": {
+    "manufacturer": "INFICON",
+    "models": [
+      "BPG402-S",
+      "BPG402-SL",
+      "BPG402-SD",
+      "BPG402-SE",
+      "BPG402-SP"
+    ],
+    "formula": "10 ** ((U - 7.75) / 0.75 + c)",
+    "units": {
+      "mbar": {
+        "c": 0.0,
+        "to_mbar": 1.0
+      },
+      "Pa": {
+        "c": 2.0,
+        "to_mbar": 0.01
+      },
+      "Torr": {
+        "c": -0.125,
+        "to_mbar": 1.333223684
+      }
+    },
+    "valid_voltage_min": 0.774,
+    "valid_voltage_max": 10.0,
+    "pressure_min_mbar": 5e-10,
+    "pressure_max_mbar": 1000.0,
+    "measurement_principle": "Bayard-Alpert hot-cathode ionization + Pirani, dual filament",
+    "measurement_range": "5e-10 to 1000 mbar, continuous",
+    "output_signal": "0 to 10 V; valid measurement signal 0.774 to 10 V; 0.75 V/decade",
+    "accuracy": "15% of reading from 1e-8 to 1e-2 mbar after 10 min stabilization",
+    "repeatability": "5% of reading from 1e-8 to 1e-2 mbar after 10 min stabilization",
+    "error_signal": "0.3 V / 0.5 V error indications according to manual",
+    "supply": "24 VDC nominal (20 to 28 VDC)",
+    "analog_connection": "Signal Pin 2, measuring signal common Pin 12; for short specified cables supply common Pin 5 can be used per manual conditions",
+    "identification": {
+      "resistance_ohm": 42000,
+      "pin": "10",
+      "reference_pin": "5",
+      "reference": "supply common / GND",
+      "note": "Identification resistor specified by the manual."
+    },
+    "gas_calibration": {
+      "reference_gas": "Air",
+      "regions_mbar": [
+        {
+          "name": "valid below 1e-3 mbar · hot-cathode table",
+          "min": null,
+          "max": 0.001,
+          "max_inclusive": false,
+          "factors": {
+            "Air": 1.0,
+            "O2": 1.0,
+            "CO": 1.0,
+            "N2": 1.0,
+            "He": 5.9,
+            "Ne": 4.1,
+            "H2": 2.4,
+            "Ar": 0.8,
+            "Kr": 0.5,
+            "Xe": 0.4
+          }
+        },
+        {
+          "name": "valid from 1e-2 to 1 mbar · Pirani table",
+          "min": 0.01,
+          "max": 1.0,
+          "min_inclusive": true,
+          "max_inclusive": true,
+          "factors": {
+            "Air": 1.0,
+            "O2": 1.0,
+            "CO": 1.0,
+            "N2": 0.9,
+            "CO2": 0.5,
+            "Water vapor": 0.7,
+            "Freon 12": 1.0,
+            "H2": 0.5,
+            "He": 0.8,
+            "Ne": 1.4,
+            "Ar": 1.7,
+            "Kr": 2.4,
+            "Xe": 3.0
+          }
+        }
+      ]
+    },
+    "source_document": "INFICON BPG402 Operating Manual, tina46e1-c (2019-01)",
+    "detection_family": "BPG402-S",
+    "communication": {
+      "analog": true,
+      "rs232": true,
+      "rs232_protocol": "INFICON continuous 9-byte frame, sensor type 12 (BPG402-Sx)",
+      "serial_controls": [
+        "degas_on",
+        "degas_off"
+      ]
+    },
+    "aliases": [
+      "BPG400"
+    ]
+  }
+}

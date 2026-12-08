@@ -1,0 +1,23 @@
+[
+  {
+    "gauge": "BPG402-S",
+    "manufacturer": "INFICON",
+    "identification_resistance_ohm": 42000,
+    "identification_pin": "10",
+    "reference_pin": "5"
+  },
+  {
+    "gauge": "PCR260",
+    "manufacturer": "Pfeiffer Vacuum",
+    "identification_resistance_ohm": 3000,
+    "identification_pin": "1",
+    "reference_pin": "5"
+  },
+  {
+    "gauge": "PSG50X / PSG51X",
+    "manufacturer": "INFICON",
+    "identification_resistance_ohm": 27000,
+    "identification_pin": "4",
+    "reference_pin": "2"
+  }
+]

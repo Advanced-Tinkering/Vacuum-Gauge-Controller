@@ -1,0 +1,24 @@
+{
+  "name": "New sensor",
+  "profile": {
+    "formula": "U",
+    "parameters": {},
+    "valid_voltage_min": 0.0,
+    "valid_voltage_max": 10.0,
+    "pressure_min_mbar": 0.0,
+    "pressure_max_mbar": 1000.0,
+    "units": {
+      "mbar": {
+        "to_mbar": 1.0
+      }
+    },
+    "measurement_principle": "Not specified",
+    "output_signal": "0–10 V",
+    "measurement_range": "Not specified",
+    "reference": "Enter manufacturer manual or source",
+    "gas_calibration": {
+      "reference_gas": "Air",
+      "regions_mbar": []
+    }
+  }
+}

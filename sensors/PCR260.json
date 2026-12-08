@@ -1,0 +1,96 @@
+{
+  "name": "PCR260",
+  "profile": {
+    "manufacturer": "Pfeiffer Vacuum",
+    "models": [
+      "PCR260"
+    ],
+    "formula": "10 ** (U - c)",
+    "units": {
+      "mbar": {
+        "c": 5.5,
+        "to_mbar": 1.0
+      },
+      "µbar": {
+        "c": 2.5,
+        "to_mbar": 0.001
+      },
+      "Torr": {
+        "c": 5.625,
+        "to_mbar": 1.333223684
+      },
+      "mTorr": {
+        "c": 2.625,
+        "to_mbar": 0.001333223684
+      },
+      "micron": {
+        "c": 2.625,
+        "to_mbar": 0.001333223684
+      },
+      "Pa": {
+        "c": 3.5,
+        "to_mbar": 0.01
+      },
+      "kPa": {
+        "c": 6.5,
+        "to_mbar": 10.0
+      }
+    },
+    "valid_voltage_min": 2.2,
+    "valid_voltage_max": 8.68,
+    "pressure_min_mbar": 0.0005,
+    "pressure_max_mbar": 1500.0,
+    "measurement_principle": "Pirani + capacitance diaphragm",
+    "measurement_range": "5e-4 to 1500 mbar",
+    "measurement_system_ranges": [
+      "5e-4 to 1 mbar: Pirani",
+      "1 to 100 mbar: crossover region",
+      "100 to 1500 mbar: capacitance diaphragm"
+    ],
+    "output_signal": "0 to 9 V; valid measuring range 2.2 to 8.68 V; 1 V/decade",
+    "accuracy": "±15% from 1e-3 to 50 mbar; ±5% from 50 to 950 mbar; ±2.5% from 950 to 1050 mbar",
+    "repeatability": "±2% from 1e-3 to 1100 mbar",
+    "response_time": "10 ms",
+    "supply": "15 to 30 VDC; ≤2.5 W",
+    "analog_connection": "Identification Pin 1; signal output Pin 2; signal common Pin 3; supply Pin 4; supply common Pin 5",
+    "identification": {
+      "resistance_ohm": 3000,
+      "pin": "1",
+      "reference_pin": "5",
+      "reference": "supply common",
+      "note": "3 kΩ identification resistor between Pin 1 and Pin 5."
+    },
+    "gas_calibration": {
+      "reference_gas": "Air",
+      "regions_mbar": [
+        {
+          "name": "valid below 1 mbar",
+          "min": null,
+          "max": 1.0,
+          "max_inclusive": false,
+          "factors": {
+            "Air": 1.0,
+            "O2": 1.0,
+            "CO": 1.0,
+            "N2": 1.0,
+            "CO2": 0.9,
+            "Water vapor": 0.5,
+            "Freon 12": 0.7,
+            "H2": 0.5,
+            "He": 0.8,
+            "Ne": 1.4,
+            "Ar": 1.7,
+            "Kr": 2.4,
+            "Xe": 3.0
+          }
+        }
+      ]
+    },
+    "source_document": "Pfeiffer Vacuum PCR260 operating instructions, BG 805 180 BE/C (2006-05)",
+    "detection_family": "PCR260",
+    "communication": {
+      "analog": true,
+      "rs232": false
+    }
+  }
+}

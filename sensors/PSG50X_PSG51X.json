@@ -1,0 +1,93 @@
+{
+  "name": "PSG50X / PSG51X",
+  "profile": {
+    "manufacturer": "INFICON",
+    "formula": "10 ** ((U - c) / 1.286)",
+    "units": {
+      "mbar": {
+        "c": 6.143,
+        "to_mbar": 1.0
+      },
+      "µbar": {
+        "c": 2.287,
+        "to_mbar": 0.001
+      },
+      "Torr": {
+        "c": 6.304,
+        "to_mbar": 1.333223684
+      },
+      "mTorr": {
+        "c": 2.448,
+        "to_mbar": 0.001333223684
+      },
+      "micron": {
+        "c": 2.448,
+        "to_mbar": 0.001333223684
+      },
+      "Pa": {
+        "c": 3.572,
+        "to_mbar": 0.01
+      },
+      "kPa": {
+        "c": 7.429,
+        "to_mbar": 10.0
+      }
+    },
+    "pressure_min_mbar": 0.0005,
+    "pressure_max_mbar": 1000.0,
+    "measurement_principle": "Pirani thermal-conductivity gauge",
+    "measurement_range": "5e-4 to 1000 mbar",
+    "output_signal": "Logarithmic; 1.286 V/decade",
+    "response_time": "80 ms",
+    "identification": {
+      "resistance_ohm": 27000,
+      "pin": "4",
+      "reference_pin": "2",
+      "reference": "supply common",
+      "max_sense_voltage_v": 5.0,
+      "note": "All listed PSG50X/PSG51X variants use the same 27 kΩ identification resistance, so resistor detection identifies the family rather than the exact model."
+    },
+    "gas_calibration": {
+      "reference_gas": "Air",
+      "regions_mbar": [
+        {
+          "name": "valid below 1 mbar",
+          "min": null,
+          "max": 1.0,
+          "max_inclusive": false,
+          "factors": {
+            "Air": 1.0,
+            "O2": 1.0,
+            "CO": 1.0,
+            "N2": 1.0,
+            "CO2": 0.9,
+            "Water vapor": 0.5,
+            "Freon 12": 0.7,
+            "H2": 0.5,
+            "He": 0.8,
+            "Ne": 1.4,
+            "Ar": 1.7,
+            "Kr": 2.4,
+            "Xe": 3.0
+          }
+        }
+      ]
+    },
+    "source_document": "INFICON PSG500/-S, PSG502-S, PSG510-S, PSG512-S operating manual, tinb99e1 (2025-11)",
+    "models": [
+      "PSG500",
+      "PSG500-S",
+      "PSG502-S",
+      "PSG510-S",
+      "PSG512-S"
+    ],
+    "detection_family": "PSG50X / PSG51X",
+    "communication": {
+      "analog": true,
+      "rs232": false
+    },
+    "aliases": [
+      "PSG500"
+    ]
+  }
+}

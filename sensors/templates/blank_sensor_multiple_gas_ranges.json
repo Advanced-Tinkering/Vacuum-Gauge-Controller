@@ -1,0 +1,66 @@
+{
+  "name": "New multi-range sensor",
+  "profile": {
+    "formula": "10 ** ((U - c) / slope)",
+    "parameters": {
+      "slope": 1.0
+    },
+    "valid_voltage_min": 0.0,
+    "valid_voltage_max": 10.0,
+    "pressure_min_mbar": 1e-09,
+    "pressure_max_mbar": 1000.0,
+    "units": {
+      "mbar": {
+        "c": 0.0,
+        "to_mbar": 1.0
+      },
+      "Pa": {
+        "c": 2.0,
+        "to_mbar": 0.01
+      }
+    },
+    "measurement_principle": "Not specified",
+    "output_signal": "0–10 V",
+    "measurement_range": "1e-9 to 1e3 mbar",
+    "reference": "Enter manufacturer manual or source",
+    "gas_calibration": {
+      "reference_gas": "Air",
+      "regions_mbar": [
+        {
+          "name": "Low-pressure range",
+          "min": null,
+          "max": 0.001,
+          "min_inclusive": true,
+          "max_inclusive": false,
+          "factors": {
+            "Air": 1.0,
+            "N2": 1.0,
+            "Ar": 1.0
+          }
+        },
+        {
+          "name": "Medium-pressure range",
+          "min": 0.001,
+          "max": 1.0,
+          "min_inclusive": true,
+          "max_inclusive": false,
+          "factors": {
+            "Air": 1.0,
+            "N2": 1.0,
+            "Ar": 1.0
+          }
+        },
+        {
+          "name": "High-pressure range",
+          "min": 1.0,
+          "max": null,
+          "min_inclusive": true,
+          "max_inclusive": true,
+          "factors": {
+            "Air": 1.0
+          }
+        }
+      ]
+    }
+  }
+}

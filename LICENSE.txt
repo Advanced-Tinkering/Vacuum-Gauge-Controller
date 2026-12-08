@@ -1,0 +1,132 @@
+ADVANCED TINKERING VACUUM GAUGE CONTROLLER
+SOURCE-AVAILABLE LICENSE, VERSION 1.0
+
+Copyright (c) 2026 Advanced Tinkering.
+All rights reserved except as expressly granted in this License.
+
+IMPORTANT: This is a custom source-available license, not an OSI-approved
+open-source license. It permits personal and professional use, but restricts
+commercial resale of the covered software and controllers built from the
+covered hardware designs.
+
+1. COVERED MATERIALS
+
+"Covered Materials" means the original Vacuum Gauge Controller software,
+source code, schematic and PCB design files, mechanical designs, CAD files,
+enclosure designs, and accompanying original project documentation distributed by Advanced Tinkering with this License,
+including modified versions based on those materials, but only to the extent
+that Advanced Tinkering owns or can license the relevant rights.
+
+Third-party software, libraries, components, manufacturer documents, and
+other separately licensed material remain subject to their own licenses.
+This License does not supersede their terms.
+
+2. PERMITTED USES
+
+Subject to the conditions below, you receive a worldwide, non-exclusive,
+royalty-free license to:
+
+(a) download, inspect, run, and use the Covered Materials for private,
+    educational, research, and internal professional or business purposes;
+(b) copy, study, modify, and adapt the Covered Materials;
+(c) share original or modified Covered Materials with others free of charge;
+(d) build or commission the manufacture of controllers or PCBs based on the
+    Covered Materials for your own personal, educational, research, or
+    internal business use;
+(e) give away individually built controllers without payment, provided an
+    attribution notice accompanies the controller; and
+(f) use a controller built under this License in a commercial laboratory,
+    company, university, or other professional setting.
+
+Using a commercial PCB fabrication or assembly service to make boards or
+controllers exclusively for your own use is expressly permitted, even if
+that service charges for manufacturing. The service provider does not
+thereby receive permission to offer the design as its own product or to
+manufacture additional units for general sale. This exception covers
+make-to-order fabrication for the customer's own use, not the independent
+offering or resale of finished controllers as products.
+
+3. ATTRIBUTION AND SHARING CONDITIONS
+
+If you distribute the Covered Materials, including modified versions, you
+must:
+
+(a) retain this License and all existing copyright and attribution notices;
+(b) credit "Advanced Tinkering" as the original project creator in an
+    appropriate, reasonably visible location, such as the accompanying
+    README, documentation, repository description, or application credits;
+(c) clearly identify any material modifications you have made; and
+(d) avoid suggesting that Advanced Tinkering has approved, certified, or
+    endorsed your modified version unless permission has been given.
+
+No mandatory credit in a video or on the exterior of a privately built
+controller is imposed by this License. A voluntary mention of the original
+project is appreciated.
+
+4. COMMERCIAL RESALE RESTRICTION
+
+Without prior written permission from Advanced Tinkering, you may NOT:
+
+(a) manufacture, assemble, market, offer for sale, sell, lease, or rent
+    controllers, controller kits, or PCB assemblies for resale when they
+    are produced using the Covered Materials or copyright-protected
+    adaptations of those materials;
+(b) sell, rent, or otherwise provide the Covered Materials, including
+    modified software versions, in exchange for a license fee, purchase
+    price, or paid access; or
+(c) distribute the covered software as part of a controller or other
+    product sold to customers.
+
+This restriction does NOT prohibit ordinary professional use of a
+controller, free sharing of the Covered Materials, or commissioned
+fabrication for a customer's own use as expressly described in Section 2.
+It also does not prohibit making videos, tutorials, or demonstrations
+about the project, including monetized videos, provided that no prohibited
+sale of the Covered Materials or covered controllers takes place.
+
+5. ADDITIONAL PERMISSIONS
+
+For authorization to sell controllers, PCB assemblies, kits, or software
+based on the Covered Materials, obtain prior written permission from the
+rights holder. Any separate commercial agreement applies only to the
+specific uses it authorizes.
+
+6. OTHER INTELLECTUAL PROPERTY RIGHTS
+
+This License grants permissions only to the extent of the rights controlled
+by the Licensor. It does not grant rights to third-party patents, trademarks,
+logos, or designs. In particular, it cannot prohibit independent use of
+unprotected technical principles or independently developed hardware where
+no enforceable rights of the Licensor apply.
+
+The name "Advanced Tinkering" may be used as required for attribution, but
+this License does not grant permission to use that name or its logos to
+market or imply endorsement of a product.
+
+7. NO WARRANTY; RESPONSIBILITY
+
+The Covered Materials are provided "AS IS", without any promise of
+fitness, performance, measurement accuracy, compatibility, or suitability
+for unattended operation, to the extent permitted by applicable law.
+You are responsible for verifying wiring, power supplies, instrument
+compatibility, safety precautions, and the functioning of your own build.
+
+Nothing in this License limits liability where such limitation is
+prohibited by applicable law, including mandatory liability for intent,
+gross negligence, or injury to life, body, or health where applicable.
+
+8. TERMINATION
+
+Your rights under this License terminate if you materially violate its
+conditions. Rights can be reinstated upon the Licensor's written agreement.
+Rights already granted directly by the Licensor to compliant recipients of
+other copies are not automatically terminated by your breach.
+
+9. SEVERABILITY AND PERMISSIONS
+
+If any part of this License is unenforceable, the remaining provisions
+continue to apply insofar as permitted by law. Permissions not granted
+here remain reserved to the relevant rights holders. A separate written
+agreement may grant additional permissions.
+
+END OF LICENSE

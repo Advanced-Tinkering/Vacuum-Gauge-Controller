@@ -1,0 +1,618 @@
+{
+  "key": "TC400",
+  "name": "TC 400",
+  "manufacturer": "Pfeiffer Vacuum",
+  "match_names": [
+    "TC_400",
+    "TC 400",
+    "TC400"
+  ],
+  "protocol": "pfeiffer_vacuum",
+  "default_primary": 398,
+  "default_secondary": [
+    316,
+    310,
+    346
+  ],
+  "default_alarm_parameter": 316,
+  "control_status_parameters": [
+    10,
+    2
+  ],
+  "parameters": {
+    "1": {
+      "name": "Heating",
+      "unit": "",
+      "data_type": 0,
+      "numeric": false,
+      "display": true,
+      "control": {
+        "kind": "toggle",
+        "data_type": 0
+      },
+      "dashboard": false,
+      "alarm": false,
+      "dashboard_control": false
+    },
+    "2": {
+      "name": "Standby",
+      "unit": "",
+      "data_type": 0,
+      "numeric": false,
+      "display": true,
+      "control": {
+        "kind": "toggle",
+        "data_type": 0
+      },
+      "dashboard": false,
+      "alarm": false,
+      "dashboard_control": false
+    },
+    "4": {
+      "name": "Run-up time control",
+      "unit": "",
+      "data_type": 0,
+      "numeric": false,
+      "display": true,
+      "control": {
+        "kind": "toggle",
+        "data_type": 0
+      },
+      "dashboard": false,
+      "alarm": false,
+      "dashboard_control": false
+    },
+    "10": {
+      "name": "Pumping station",
+      "unit": "",
+      "data_type": 0,
+      "numeric": false,
+      "display": true,
+      "control": {
+        "kind": "toggle",
+        "data_type": 0
+      },
+      "dashboard": false,
+      "alarm": false,
+      "dashboard_control": false
+    },
+    "12": {
+      "name": "Enable venting",
+      "unit": "",
+      "data_type": 0,
+      "numeric": false,
+      "display": true,
+      "control": {
+        "kind": "toggle",
+        "data_type": 0
+      },
+      "dashboard": false,
+      "alarm": false,
+      "dashboard_control": false
+    },
+    "23": {
+      "name": "Turbopump motor",
+      "unit": "",
+      "data_type": 0,
+      "numeric": false,
+      "display": true,
+      "control": {
+        "kind": "toggle",
+        "data_type": 0
+      },
+      "dashboard": false,
+      "alarm": false,
+      "dashboard_control": false
+    },
+    "25": {
+      "name": "Backing-pump mode",
+      "unit": "",
+      "data_type": 7,
+      "numeric": false,
+      "display": true,
+      "control": {
+        "kind": "enum",
+        "data_type": 7,
+        "options": {
+          "0": "Continuous",
+          "1": "Intermittent",
+          "2": "Delayed switch-on"
+        }
+      },
+      "dashboard": false,
+      "alarm": false,
+      "dashboard_control": false
+    },
+    "26": {
+      "name": "Rotation-speed setting mode",
+      "unit": "",
+      "data_type": 7,
+      "numeric": false,
+      "display": true,
+      "control": {
+        "kind": "toggle",
+        "data_type": 7
+      },
+      "dashboard": false,
+      "alarm": false,
+      "dashboard_control": false
+    },
+    "27": {
+      "name": "Gas mode",
+      "unit": "",
+      "data_type": 7,
+      "numeric": false,
+      "display": true,
+      "control": {
+        "kind": "enum",
+        "data_type": 7,
+        "options": {
+          "0": "Heavy gases",
+          "1": "Light gases",
+          "2": "Helium"
+        }
+      },
+      "dashboard": false,
+      "alarm": false,
+      "dashboard_control": false
+    },
+    "30": {
+      "name": "Venting mode",
+      "unit": "",
+      "data_type": 7,
+      "numeric": false,
+      "display": true,
+      "control": {
+        "kind": "enum",
+        "data_type": 7,
+        "options": {
+          "0": "Delayed venting",
+          "1": "No venting",
+          "2": "Direct venting"
+        }
+      },
+      "dashboard": false,
+      "alarm": false,
+      "dashboard_control": false
+    },
+    "50": {
+      "name": "Sealing gas",
+      "unit": "",
+      "data_type": 0,
+      "numeric": false,
+      "display": true,
+      "control": {
+        "kind": "toggle",
+        "data_type": 0
+      },
+      "dashboard": false,
+      "alarm": false,
+      "dashboard_control": false
+    },
+    "300": {
+      "name": "Remote priority",
+      "unit": "",
+      "data_type": 0,
+      "numeric": false,
+      "display": true,
+      "dashboard": false,
+      "alarm": false
+    },
+    "302": {
+      "name": "Speed switchpoint attained",
+      "unit": "",
+      "data_type": 0,
+      "numeric": false,
+      "display": true,
+      "dashboard": false,
+      "alarm": false
+    },
+    "303": {
+      "name": "Error code",
+      "unit": "",
+      "data_type": 4,
+      "numeric": false,
+      "display": true,
+      "role": "error",
+      "dashboard": false,
+      "alarm": false
+    },
+    "304": {
+      "name": "Electronics overtemperature",
+      "unit": "",
+      "data_type": 0,
+      "numeric": false,
+      "display": true,
+      "dashboard": false,
+      "alarm": false
+    },
+    "305": {
+      "name": "Pump overtemperature",
+      "unit": "",
+      "data_type": 0,
+      "numeric": false,
+      "display": true,
+      "dashboard": false,
+      "alarm": false
+    },
+    "306": {
+      "name": "Set speed attained",
+      "unit": "",
+      "data_type": 0,
+      "numeric": false,
+      "display": true,
+      "dashboard": false,
+      "alarm": false
+    },
+    "307": {
+      "name": "Pump accelerates",
+      "unit": "",
+      "data_type": 0,
+      "numeric": false,
+      "display": true,
+      "dashboard": false,
+      "alarm": false
+    },
+    "308": {
+      "name": "Set speed",
+      "unit": "Hz",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "dashboard": false,
+      "alarm": false
+    },
+    "309": {
+      "name": "Actual speed",
+      "unit": "Hz",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "dashboard": false,
+      "alarm": false
+    },
+    "310": {
+      "name": "Drive current",
+      "unit": "A",
+      "data_type": 2,
+      "numeric": true,
+      "display": true,
+      "decimals": 2,
+      "dashboard": true,
+      "alarm": true
+    },
+    "311": {
+      "name": "Pump operating hours",
+      "unit": "h",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "dashboard": false,
+      "alarm": false
+    },
+    "312": {
+      "name": "Firmware version",
+      "unit": "",
+      "data_type": 4,
+      "numeric": false,
+      "display": true,
+      "dashboard": false,
+      "alarm": false
+    },
+    "313": {
+      "name": "Drive voltage",
+      "unit": "V",
+      "data_type": 2,
+      "numeric": true,
+      "display": true,
+      "decimals": 2,
+      "dashboard": true,
+      "alarm": true
+    },
+    "314": {
+      "name": "Electronics operating hours",
+      "unit": "h",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "dashboard": false,
+      "alarm": false
+    },
+    "315": {
+      "name": "Nominal speed",
+      "unit": "Hz",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "dashboard": false,
+      "alarm": false
+    },
+    "316": {
+      "name": "Drive power",
+      "unit": "W",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "dashboard": true,
+      "alarm": true
+    },
+    "319": {
+      "name": "Pump cycles",
+      "unit": "",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "dashboard": false,
+      "alarm": false
+    },
+    "324": {
+      "name": "Power-stage temperature",
+      "unit": "°C",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "dashboard": false,
+      "alarm": false
+    },
+    "326": {
+      "name": "Electronics temperature",
+      "unit": "°C",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "dashboard": true,
+      "alarm": true
+    },
+    "330": {
+      "name": "Pump-bottom temperature",
+      "unit": "°C",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "dashboard": false,
+      "alarm": false
+    },
+    "342": {
+      "name": "Bearing temperature",
+      "unit": "°C",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "dashboard": true,
+      "alarm": true
+    },
+    "346": {
+      "name": "Motor temperature",
+      "unit": "°C",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "dashboard": true,
+      "alarm": true
+    },
+    "349": {
+      "name": "Electronic drive unit",
+      "unit": "",
+      "data_type": 4,
+      "numeric": false,
+      "display": true,
+      "role": "identity",
+      "dashboard": false,
+      "alarm": false
+    },
+    "354": {
+      "name": "Hardware version",
+      "unit": "",
+      "data_type": 4,
+      "numeric": false,
+      "display": true,
+      "dashboard": false,
+      "alarm": false
+    },
+    "384": {
+      "name": "Rotor temperature",
+      "unit": "°C",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "dashboard": false,
+      "alarm": false
+    },
+    "397": {
+      "name": "Set speed",
+      "unit": "rpm",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "dashboard": false,
+      "alarm": false
+    },
+    "398": {
+      "name": "Actual speed",
+      "unit": "rpm",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "dashboard": true,
+      "alarm": true
+    },
+    "399": {
+      "name": "Nominal speed",
+      "unit": "rpm",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "dashboard": false,
+      "alarm": false
+    },
+    "700": {
+      "name": "Run-up time setpoint",
+      "unit": "min",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "control": {
+        "kind": "number",
+        "data_type": 1,
+        "min": 1,
+        "max": 120,
+        "step": 1,
+        "decimals": 0
+      },
+      "dashboard": false,
+      "alarm": false,
+      "dashboard_control": false
+    },
+    "701": {
+      "name": "Speed switchpoint 1",
+      "unit": "%",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "control": {
+        "kind": "number",
+        "data_type": 1,
+        "min": 50,
+        "max": 97,
+        "step": 1,
+        "decimals": 0
+      },
+      "dashboard": false,
+      "alarm": false,
+      "dashboard_control": false
+    },
+    "707": {
+      "name": "Rotation-speed setpoint",
+      "unit": "%",
+      "data_type": 2,
+      "numeric": true,
+      "display": true,
+      "decimals": 1,
+      "control": {
+        "kind": "number",
+        "data_type": 2,
+        "min": 20,
+        "max": 100,
+        "step": 0.1,
+        "decimals": 1
+      },
+      "dashboard": true,
+      "alarm": false,
+      "dashboard_control": true
+    },
+    "708": {
+      "name": "Power setpoint",
+      "unit": "%",
+      "data_type": 7,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "control": {
+        "kind": "number",
+        "data_type": 7,
+        "min": 10,
+        "max": 100,
+        "step": 1,
+        "decimals": 0
+      },
+      "dashboard": false,
+      "alarm": false,
+      "dashboard_control": false
+    },
+    "717": {
+      "name": "Standby speed setpoint",
+      "unit": "%",
+      "data_type": 2,
+      "numeric": true,
+      "display": true,
+      "decimals": 1,
+      "control": {
+        "kind": "number",
+        "data_type": 2,
+        "min": 20,
+        "max": 100,
+        "step": 0.1,
+        "decimals": 1
+      },
+      "dashboard": true,
+      "alarm": false,
+      "dashboard_control": true
+    },
+    "719": {
+      "name": "Speed switchpoint 2",
+      "unit": "%",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "control": {
+        "kind": "number",
+        "data_type": 1,
+        "min": 5,
+        "max": 97,
+        "step": 1,
+        "decimals": 0
+      },
+      "dashboard": false,
+      "alarm": false,
+      "dashboard_control": false
+    },
+    "720": {
+      "name": "Delayed-venting speed",
+      "unit": "%",
+      "data_type": 7,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "control": {
+        "kind": "number",
+        "data_type": 7,
+        "min": 40,
+        "max": 98,
+        "step": 1,
+        "decimals": 0
+      },
+      "dashboard": false,
+      "alarm": false,
+      "dashboard_control": false
+    },
+    "721": {
+      "name": "Delayed-venting time",
+      "unit": "s",
+      "data_type": 1,
+      "numeric": true,
+      "display": true,
+      "decimals": 0,
+      "control": {
+        "kind": "number",
+        "data_type": 1,
+        "min": 6,
+        "max": 3600,
+        "step": 1,
+        "decimals": 0
+      },
+      "dashboard": false,
+      "alarm": false,
+      "dashboard_control": false
+    }
+  },
+  "source_note": "Pfeiffer TC 400 operating instructions and RS485 parameter set. The normal dashboard is limited to key live telemetry plus rotation-speed and standby-speed setpoints. Detailed configuration, service/status values and less frequently used controls remain in Advanced."
+}
