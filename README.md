@@ -1,6 +1,7 @@
 # Vacuum Gauge Controller
 
 A Raspberry Pi-based, dual-channel vacuum gauge and pump controller I developed for the hobby community. The application uses Python and PySide6 and is designed for Controller I featured in this video: https://youtu.be/wF_3V5OlWSw
+You can find all the files for the PCB here: https://www.patreon.com/AdvancedTinkering/posts/raspberry-pi-and-177236522
 
 This repository is intended for community collaboration on the controller software. Bug reports, instrument profiles, documentation improvements and pull requests are welcome.
 
