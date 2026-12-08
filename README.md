@@ -18,6 +18,21 @@ This repository is intended for community collaboration on the controller softwa
 - Touchscreen controls, on-screen keyboards, graphical display, alarms, cooling control, recording and diagnostics.
 - Desktop simulation and regression tests that do not require a physical controller.
 
+## Hardware
+
+The hardware design files for the V2.2 Vacuum Gauge Controller are available in the [hardware directory](hardware/README.md).
+
+The hardware documentation includes:
+
+- Editable EasyEDA Pro project
+- Main controller and Raspberry Pi adapter schematics
+- Bills of materials (BOM)
+- STEP model of the enclosure
+- Hardware connector and wiring documentation
+
+Hardware and software revisions are maintained independently. Hardware improvements and community contributions are welcome.
+
+
 ## Documentation
 
 | Document | Contents |
